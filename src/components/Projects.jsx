@@ -14,7 +14,7 @@ export const Projects = () => {
         "Generate and download QR codes dynamically using React and QR Code API integration.",
       tech: ["React", "API", "JavaScript"],
       github: "https://github.com/sakthichidambaram457509-source/Qrcode-generator",
-      live: "https://qrcode-gen-1.vercel.app/",
+      live: "#",
     },
     {
       title: "Student Management System",
