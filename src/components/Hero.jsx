@@ -28,7 +28,7 @@ export const Hero = () => {
 
         <div className="hero-image">
           <img
-            src="/profile.jpg"
+            src="/me.jpg"
             alt="Sakthi"
           />
         </div>
