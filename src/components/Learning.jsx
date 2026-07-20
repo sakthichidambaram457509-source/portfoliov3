@@ -1,11 +1,9 @@
 export const Learning = () => {
   const learningSkills = [
-    "Context API",
-    "React Router",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "JWT Authentication"
+    "Linux",
+    "AWS",
+    "Docker",
+    "Kubernetes"
   ];
 
   return (
@@ -13,8 +11,8 @@ export const Learning = () => {
       <h2 className="section-title">Currently Learning</h2>
 
       <p className="learning-text">
-        I continuously improve my skills by learning modern technologies
-        used in Full Stack Development.
+        I am currently learning Cloud Computing and DevOps technologies to build,
+        deploy, and manage scalable applications using modern cloud platforms and tools.
       </p>
 
       <div className="learning-grid">
